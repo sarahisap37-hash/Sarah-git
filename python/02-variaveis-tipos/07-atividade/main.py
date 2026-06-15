@@ -1,17 +1,17 @@
+# Entrada de dados
 nome = input('Digite seu nome: ')
-ano_de_nascimento = int(input ('Digite seu ano de nascimento: '))
+ano_nascimento = input('Digite seu ano de nascimento: ')
 
-print(f'Olá, {nome}')
-print(f'Olá, {ano_de_nascimento}')
-
+# Verificando tipos recebidos
 print(type(nome))
-print(type(ano_de_nascimento))
+print(type(ano_nascimento))
 
-#conversão
-ano_de_nascimento_int = int(ano_de_nascimento)
+# Conversão
+ano_nascimento_int = int(ano_nascimento)
 
-#Processamento
+# Processamento
 ANO_ATUAL = 2026
-idade = ANO_ATUAL - ano_de_nascimento_int
+idade = ANO_ATUAL - ano_nascimento_int
+
 # Saída formatada
-print (f'Olá {nome}, sua idade é {idade} anos')
+print(f'Olá {nome}, sua idade é {idade} anos')
