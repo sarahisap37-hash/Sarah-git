@@ -16,5 +16,5 @@ if idade >= 18:
 
 if nota >= 9.0:
         conceito = 'A '
-        situacao
+        situacao = 'B'
         
